@@ -42,8 +42,8 @@ conda/
 # VS Code
 .vscode/
 
-# Model artifacts and checkpoints
-models/
+# Model artifacts and checkpoints (not source code in src/models/)
+/models/
 checkpoints/
 *.h5
 *.hdf5
